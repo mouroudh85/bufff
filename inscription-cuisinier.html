@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devenir Cuisinier - MiamLocal</title>
+    <meta name="description" content="Rejoignez MiamLocal et transformez votre passion culinaire en revenus. Inscrivez-vous dès maintenant !">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'green-organic': '#4CAF50',
+                        'orange-vibrant': '#FF9800',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'display': ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #4CAF50;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Barre de Navigation -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl md:text-3xl font-bold text-green-organic">
+                        <i class="fas fa-utensils mr-2"></i>MiamLocal
+                    </a>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-green-organic transition-colors font-medium">Accueil</a>
+                    <a href="index.html#comment-ca-marche" class="text-gray-700 hover:text-green-organic transition-colors font-medium">Comment ça Marche ?</a>
+                    <a href="inscription-cuisinier.html" class="text-green-organic font-semibold">Devenir Cuisinier</a>
+                    <a href="index.html#a-propos" class="text-gray-700 hover:text-green-organic transition-colors font-medium">À Propos</a>
+                </div>
+                
+                <!-- Menu Hamburger Mobile -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Menu Mobile -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-700 hover:text-green-organic transition-colors font-medium">Accueil</a>
+                    <a href="index.html#comment-ca-marche" class="text-gray-700 hover:text-green-organic transition-colors font-medium">Comment ça Marche ?</a>
+                    <a href="inscription-cuisinier.html" class="text-green-organic font-semibold">Devenir Cuisinier</a>
+                    <a href="index.html#a-propos" class="text-gray-700 hover:text-green-organic transition-colors font-medium">À Propos</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="pt-24 md:pt-32 pb-12 bg-gradient-to-br from-orange-50 to-green-50">
+        <div class="container mx-auto px-4 text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-orange-vibrant text-white rounded-full w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                    <i class="fas fa-chef-hat text-4xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    Devenez Cuisinier <span class="text-orange-vibrant">MiamLocal</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8">
+                    Transformez votre passion culinaire en revenus. Cuisinez depuis chez vous, 
+                    définissez vos horaires et vendez vos plats à votre voisinage.
+                </p>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-4 max-w-2xl mx-auto mb-8">
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <div class="text-3xl font-bold text-green-organic">500+</div>
+                        <div class="text-sm text-gray-600">Cuisiniers</div>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <div class="text-3xl font-bold text-orange-vibrant">2000+</div>
+                        <div class="text-sm text-gray-600">Commandes/mois</div>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <div class="text-3xl font-bold text-green-organic">85%</div>
+                        <div class="text-sm text-gray-600">Commission</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Avantages -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center p-6">
+                    <div class="bg-green-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-clock text-green-organic text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Flexibilité Totale</h3>
+                    <p class="text-gray-600">Cuisinez quand vous voulez, où vous voulez</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-orange-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-euro-sign text-orange-vibrant text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Revenus Attractifs</h3>
+                    <p class="text-gray-600">Gardez 85% de vos ventes</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-green-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-users text-green-organic text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Communauté Locale</h3>
+                    <p class="text-gray-600">Partagez avec vos voisins</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Formulaire d'Inscription -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">
+                        Formulaire d'Inscription
+                    </h2>
+                    
+                    <form id="inscription-form" class="space-y-6">
+                        <!-- Informations Personnelles -->
+                        <div class="border-b pb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i class="fas fa-user text-green-organic mr-2"></i>
+                                Informations Personnelles
+                            </h3>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Prénom *</label>
+                                    <input type="text" name="prenom" required 
+                                           class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                           placeholder="Votre prénom">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Nom *</label>
+                                    <input type="text" name="nom" required 
+                                           class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                           placeholder="Votre nom">
+                                </div>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <label class="block text-gray-700 font-medium mb-2">Email *</label>
+                                <input type="email" name="email" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                       placeholder="votre.email@exemple.com">
+                            </div>
+                            
+                            <div class="mt-4">
+                                <label class="block text-gray-700 font-medium mb-2">Téléphone *</label>
+                                <input type="tel" name="telephone" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                       placeholder="06 XX XX XX XX">
+                            </div>
+                        </div>
+                        
+                        <!-- Adresse -->
+                        <div class="border-b pb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i class="fas fa-map-marker-alt text-orange-vibrant mr-2"></i>
+                                Adresse (Marseille)
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Adresse complète *</label>
+                                    <input type="text" name="adresse" required 
+                                           class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                           placeholder="12 rue de la République">
+                                </div>
+                                
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-gray-700 font-medium mb-2">Code Postal *</label>
+                                        <input type="text" name="code_postal" required pattern="13[0-9]{3}"
+                                               class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                               placeholder="13XXX">
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-gray-700 font-medium mb-2">Arrondissement</label>
+                                        <select name="arrondissement" required
+                                                class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                            <option value="">Choisir...</option>
+                                            <option value="13001">13001 - 1er</option>
+                                            <option value="13002">13002 - 2ème</option>
+                                            <option value="13003">13003 - 3ème</option>
+                                            <option value="13004">13004 - 4ème</option>
+                                            <option value="13005">13005 - 5ème</option>
+                                            <option value="13006">13006 - 6ème</option>
+                                            <option value="13007">13007 - 7ème</option>
+                                            <option value="13008">13008 - 8ème</option>
+                                            <option value="13009">13009 - 9ème</option>
+                                            <option value="13010">13010 - 10ème</option>
+                                            <option value="13011">13011 - 11ème</option>
+                                            <option value="13012">13012 - 12ème</option>
+                                            <option value="13013">13013 - 13ème</option>
+                                            <option value="13014">13014 - 14ème</option>
+                                            <option value="13015">13015 - 15ème</option>
+                                            <option value="13016">13016 - 16ème</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Expérience Culinaire -->
+                        <div class="border-b pb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i class="fas fa-utensils text-green-organic mr-2"></i>
+                                Expérience Culinaire
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Type de cuisine *</label>
+                                    <select name="type_cuisine" required
+                                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                        <option value="">Choisir...</option>
+                                        <option value="francaise">Française</option>
+                                        <option value="italienne">Italienne</option>
+                                        <option value="asiatique">Asiatique</option>
+                                        <option value="maghrebine">Maghrébine</option>
+                                        <option value="vegetarienne">Végétarienne/Vegan</option>
+                                        <option value="patisserie">Pâtisserie</option>
+                                        <option value="fusion">Fusion</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Années d'expérience *</label>
+                                    <select name="experience" required
+                                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                        <option value="">Choisir...</option>
+                                        <option value="debutant">Débutant (moins d'1 an)</option>
+                                        <option value="1-3">1-3 ans</option>
+                                        <option value="3-5">3-5 ans</option>
+                                        <option value="5-10">5-10 ans</option>
+                                        <option value="10+">Plus de 10 ans</option>
+                                        <option value="professionnel">Chef professionnel</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Spécialités (décrivez vos plats signatures) *</label>
+                                    <textarea name="specialites" required rows="4"
+                                              class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                              placeholder="Ex: Couscous royal fait maison, tajines, pâtisseries orientales..."></textarea>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-gray-700 font-medium mb-2">Capacité de production (repas/jour)</label>
+                                    <select name="capacite" required
+                                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                        <option value="">Choisir...</option>
+                                        <option value="5-10">5-10 repas</option>
+                                        <option value="10-20">10-20 repas</option>
+                                        <option value="20-30">20-30 repas</option>
+                                        <option value="30+">Plus de 30 repas</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Certification et Engagement -->
+                        <div class="border-b pb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i class="fas fa-certificate text-orange-vibrant mr-2"></i>
+                                Certifications & Engagement
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <input type="checkbox" name="hygiene" required id="hygiene"
+                                           class="mt-1 mr-3 w-5 h-5 text-green-organic">
+                                    <label for="hygiene" class="text-gray-700">
+                                        Je m'engage à respecter les normes d'hygiène alimentaire (HACCP) *
+                                    </label>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <input type="checkbox" name="bio" id="bio"
+                                           class="mt-1 mr-3 w-5 h-5 text-green-organic">
+                                    <label for="bio" class="text-gray-700">
+                                        J'utilise principalement des ingrédients bio et locaux
+                                    </label>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <input type="checkbox" name="assurance" id="assurance"
+                                           class="mt-1 mr-3 w-5 h-5 text-green-organic">
+                                    <label for="assurance" class="text-gray-700">
+                                        Je possède ou m'engage à souscrire une assurance responsabilité civile professionnelle
+                                    </label>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <input type="checkbox" name="cgv" required id="cgv"
+                                           class="mt-1 mr-3 w-5 h-5 text-green-organic">
+                                    <label for="cgv" class="text-gray-700">
+                                        J'accepte les <a href="#" class="text-green-organic underline">Conditions Générales d'Utilisation</a> et la <a href="#" class="text-green-organic underline">Politique de Confidentialité</a> *
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Motivation -->
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i class="fas fa-heart text-green-organic mr-2"></i>
+                                Pourquoi MiamLocal ?
+                            </h3>
+                            
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">
+                                    Parlez-nous de votre motivation (optionnel)
+                                </label>
+                                <textarea name="motivation" rows="4"
+                                          class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg"
+                                          placeholder="Pourquoi souhaitez-vous rejoindre MiamLocal ? Qu'est-ce qui vous passionne dans la cuisine ?"></textarea>
+                            </div>
+                        </div>
+                        
+                        <!-- Boutons -->
+                        <div class="pt-6 flex flex-col sm:flex-row gap-4">
+                            <button type="submit" 
+                                    class="flex-1 bg-green-organic text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-green-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                                <i class="fas fa-paper-plane mr-2"></i>Envoyer ma candidature
+                            </button>
+                            <button type="reset" 
+                                    class="flex-1 bg-gray-200 text-gray-700 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-300 transition-colors">
+                                <i class="fas fa-redo mr-2"></i>Réinitialiser
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Message de confirmation (caché par défaut) -->
+                    <div id="success-message" class="hidden mt-8 p-6 bg-green-100 border-l-4 border-green-organic rounded-lg">
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-green-organic text-3xl mr-4"></i>
+                            <div>
+                                <h4 class="text-xl font-bold text-green-organic mb-2">Candidature envoyée avec succès ! 🎉</h4>
+                                <p class="text-gray-700">
+                                    Merci pour votre candidature ! Notre équipe va l'examiner et vous contactera 
+                                    dans les 48 heures. Surveillez votre boîte email.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Questions Fréquentes</h2>
+                
+                <div class="space-y-4">
+                    <details class="bg-gray-50 rounded-lg p-6 cursor-pointer">
+                        <summary class="font-bold text-lg text-gray-900 flex items-center justify-between">
+                            Dois-je avoir un diplôme de cuisine ?
+                            <i class="fas fa-chevron-down text-green-organic"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">
+                            Non, aucun diplôme n'est requis ! Nous valorisons la passion et la qualité de vos plats. 
+                            Cependant, vous devez respecter les normes d'hygiène alimentaire.
+                        </p>
+                    </details>
+                    
+                    <details class="bg-gray-50 rounded-lg p-6 cursor-pointer">
+                        <summary class="font-bold text-lg text-gray-900 flex items-center justify-between">
+                            Quelle commission prend MiamLocal ?
+                            <i class="fas fa-chevron-down text-green-organic"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">
+                            Nous prenons seulement 15% de commission. Vous gardez 85% de vos ventes !
+                        </p>
+                    </details>
+                    
+                    <details class="bg-gray-50 rounded-lg p-6 cursor-pointer">
+                        <summary class="font-bold text-lg text-gray-900 flex items-center justify-between">
+                            Comment sont gérées les livraisons ?
+                            <i class="fas fa-chevron-down text-green-organic"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">
+                            Vous choisissez : retrait sur place ou livraison. Pour la livraison, vous pouvez utiliser 
+                            notre réseau de livreurs partenaires ou gérer vous-même.
+                        </p>
+                    </details>
+                    
+                    <details class="bg-gray-50 rounded-lg p-6 cursor-pointer">
+                        <summary class="font-bold text-lg text-gray-900 flex items-center justify-between">
+                            Quand suis-je payé ?
+                            <i class="fas fa-chevron-down text-green-organic"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">
+                            Les paiements sont effectués chaque semaine par virement bancaire.
+                        </p>
+                    </details>
+                    
+                    <details class="bg-gray-50 rounded-lg p-6 cursor-pointer">
+                        <summary class="font-bold text-lg text-gray-900 flex items-center justify-between">
+                            Puis-je définir mes propres horaires ?
+                            <i class="fas fa-chevron-down text-green-organic"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">
+                            Absolument ! Vous avez une flexibilité totale. Vous décidez quand cuisiner et combien de repas proposer.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Logo -->
+                <div>
+                    <a href="index.html" class="text-3xl font-bold text-green-organic mb-4 inline-block">
+                        <i class="fas fa-utensils mr-2"></i>MiamLocal
+                    </a>
+                    <p class="text-gray-400">
+                        La plateforme qui connecte les gourmets marseillais aux meilleurs chefs de quartier.
+                    </p>
+                </div>
+                
+                <!-- Liens Rapides -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Liens Rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="index.html#comment-ca-marche" class="text-gray-400 hover:text-white">Comment ça Marche ?</a></li>
+                        <li><a href="inscription-cuisinier.html" class="text-gray-400 hover:text-white">Devenir Cuisinier</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact</h3>
+                    <p class="text-gray-400 mb-2">
+                        <i class="fas fa-envelope mr-2"></i>contact@miamlocal.fr
+                    </p>
+                    <p class="text-gray-400 mb-4">
+                        <i class="fas fa-phone mr-2"></i>04 XX XX XX XX
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-800 hover:bg-green-organic w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-orange-vibrant w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 MiamLocal. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // Menu mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+        
+        // Gestion du formulaire
+        const form = document.getElementById('inscription-form');
+        const successMessage = document.getElementById('success-message');
+        
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Récupération des données du formulaire
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+            
+            // Simulation d'envoi (en production, envoyer à votre backend)
+            console.log('Données du formulaire:', data);
+            
+            // Afficher le message de succès
+            form.style.display = 'none';
+            successMessage.classList.remove('hidden');
+            
+            // Scroll vers le message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // En production, remplacer par un vrai appel API:
+            /*
+            fetch('/api/inscription-cuisinier', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => response.json())
+            .then(result => {
+                form.style.display = 'none';
+                successMessage.classList.remove('hidden');
+            })
+            .catch(error => {
+                alert('Erreur lors de l\'envoi. Veuillez réessayer.');
+                console.error('Error:', error);
+            });
+            */
+        });
+        
+        // Animation smooth des details
+        document.querySelectorAll('details').forEach(detail => {
+            detail.addEventListener('toggle', function() {
+                if (this.open) {
+                    document.querySelectorAll('details').forEach(otherDetail => {
+                        if (otherDetail !== this && otherDetail.open) {
+                            otherDetail.open = false;
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
